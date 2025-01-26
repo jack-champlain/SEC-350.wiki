@@ -1,6 +1,6 @@
 ![log1](https://github.com/user-attachments/assets/c8abcaba-d349-4880-a465-e006bd627f5a)
 
-* installs rsyslog
+* installs rsyslog, works on both log and web
 
 ![log2](https://github.com/user-attachments/assets/b1f39057-dfe3-47ff-ad28-6745236ad365)
 
