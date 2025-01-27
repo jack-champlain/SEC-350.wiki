@@ -11,6 +11,7 @@
 * reloads the firewall to allow the ports
 
 ![log4](https://github.com/user-attachments/assets/06e9e726-0364-4992-b26e-298eee77b612)
+![{9A0E4344-4587-4C9F-8787-9CFB5DB151A5}](https://github.com/user-attachments/assets/47139fe3-376b-458c-a325-992bdcfb0f4d)
 
 * edits the rsyslog.conf file, ran sudo nano /etc/rsyslog.conf and uncommented those 4 lines to use the port 514
 
