@@ -16,7 +16,7 @@
 
 ![2 2-5](https://github.com/user-attachments/assets/b465318a-5346-44a4-a8ca-431196b0ad52)
 
-* allows for NAT Forwarding for LAN 
+* allows for NAT Forwarding for LAN, missing: set service dns forwarding allow-from 172.16.150.0/24
 
 ![2 2-6](https://github.com/user-attachments/assets/70e12607-b659-4382-8988-ee70256ce536)
 
